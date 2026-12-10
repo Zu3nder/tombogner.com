@@ -18,327 +18,127 @@
     <meta name="twitter:description" content="Product Design &amp; Brand Direction." />
     <meta name="twitter:image" content="https://www.tombogner.com/assets/og.jpg" />
 
-    <link
-      rel="icon"
-      href="assets/favicon-light.png"
-      media="(prefers-color-scheme: light)"
-    />
-    <link
-      rel="icon"
-      href="assets/favicon-dark.png"
-      media="(prefers-color-scheme: dark)"
-    />
+    <link rel="icon" href="assets/favicon-light.png" media="(prefers-color-scheme: light)" />
+    <link rel="icon" href="assets/favicon-dark.png" media="(prefers-color-scheme: dark)" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600;1,700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/alt.css" />
   </head>
   <body>
-    <div class="page">
-      <header class="hero">
-        <h1>Tom Bogner</h1>
-        <p class="hero-lead">
-          Product Design &amp; Brand Direction.
-          <span class="muted"
-            >Crafting products with clarity and purpose for over a decade.</span
-          >
-        </p>
-      </header>
+    <header class="topline">
+      <a href="mailto:thomasbogner89@gmail.com">mail@tombogner.com</a>
+      <span>Berlin, <span id="berlin-clock">--:--</span></span>
+    </header>
 
-      <figure class="media">
-        <video
-          id="showreel"
-          autoplay
-          muted
-          loop
-          playsinline
-          preload="metadata"
-          poster="assets/showreel-poster.jpg"
-          data-start-at="0.812"
-          aria-label="Selected work showreel"
-        >
-          <source src="assets/showreel.mp4" type="video/mp4" />
+    <div class="stage" aria-label="Selected work">
+      <a class="tile" href="pitch/" style="--x: 3%; --y: 7%; --w: 28vw; --speed: 1.2">
+        <img src="assets/case-studies/pitch/01.png" alt="Pitch workspace" width="2048" height="864" />
+        <span class="tile-label"><i>I</i> Pitch <em>2020–2024</em></span>
+      </a>
+      <a class="tile" href="microsoft/" style="--x: 66%; --y: 5%; --w: 24vw; --speed: 0.8">
+        <img src="assets/case-studies/microsoft/01.png" alt="Microsoft To-Do on mobile" width="1744" height="1080" />
+        <span class="tile-label"><i>II</i> Microsoft <em>2015–2020</em></span>
+      </a>
+      <div class="tile tile--static" style="--x: 22%; --y: 33%; --w: 8vw; --speed: 1.6">
+        <img src="assets/logos/mirelo.png" alt="Mirelo logo" width="306" height="306" />
+        <span class="tile-label"><i>VI</i> Mirelo <em>2026–Now</em></span>
+      </div>
+      <a class="tile" href="app-basics/" style="--x: 39%; --y: 29%; --w: 20vw; --speed: 1">
+        <img src="assets/case-studies/app-basics/02-poster.jpg" alt="Wunderlist motion prototype" width="1280" height="960" />
+        <span class="tile-label"><i>III</i> Wunderlist <em>2011–2017</em></span>
+      </a>
+      <a class="tile" href="sqior/" style="--x: 5%; --y: 50%; --w: 24vw; --speed: 1.4">
+        <video autoplay muted loop playsinline preload="metadata" poster="assets/case-studies/sqior/01-poster.jpg">
+          <source src="assets/case-studies/sqior/01.mp4" type="video/mp4" />
         </video>
-      </figure>
-
-      <section class="section" id="experience" aria-labelledby="experience-title">
-        <h2 class="section-title" id="experience-title">Experience</h2>
-        <ul class="experience-list">
-          <li>
-            <div class="experience-item experience-item--static">
-              <img
-                class="experience-logo"
-                src="assets/logos/mirelo.png"
-                alt=""
-                width="40"
-                height="40"
-              />
-              <span class="experience-copy">
-                <span class="experience-top">
-                  <span class="experience-company">Mirelo</span>
-                  <span class="experience-years">2026 - Now</span>
-                </span>
-                <span class="experience-role">Principal Designer</span>
-              </span>
-            </div>
-          </li>
-          <li>
-            <a class="experience-item" href="pitch/">
-              <img
-                class="experience-logo"
-                src="assets/logos/pitch.png"
-                alt=""
-                width="40"
-                height="40"
-              />
-              <span class="experience-copy">
-                <span class="experience-top">
-                  <span class="experience-company">Pitch</span>
-                  <span class="experience-years">2020 - 2024</span>
-                </span>
-                <span class="experience-role">Staff Designer</span>
-              </span>
-              <span class="chevron" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path d="M9 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </span>
-            </a>
-          </li>
-          <li>
-            <a class="experience-item" href="microsoft/">
-              <img
-                class="experience-logo"
-                src="assets/logos/microsoft.png"
-                alt=""
-                width="40"
-                height="40"
-              />
-              <span class="experience-copy">
-                <span class="experience-top">
-                  <span class="experience-company">Microsoft</span>
-                  <span class="experience-years">2015 - 2020</span>
-                </span>
-                <span class="experience-role">Senior Designer</span>
-              </span>
-              <span class="chevron" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path d="M9 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </span>
-            </a>
-          </li>
-          <li>
-            <a class="experience-item" href="app-basics/">
-              <img
-                class="experience-logo"
-                src="assets/logos/wunderlist.png"
-                alt=""
-                width="40"
-                height="40"
-              />
-              <span class="experience-copy">
-                <span class="experience-top">
-                  <span class="experience-company">Wunderlist</span>
-                  <span class="experience-years">2011 - 2017</span>
-                </span>
-                <span class="experience-role">Senior Designer</span>
-              </span>
-              <span class="chevron" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path d="M9 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </span>
-            </a>
-          </li>
-          <li>
-            <a class="experience-item" href="sqior/">
-              <img
-                class="experience-logo"
-                src="assets/logos/sqior.png"
-                alt=""
-                width="40"
-                height="40"
-              />
-              <span class="experience-copy">
-                <span class="experience-top">
-                  <span class="experience-company">sqior</span>
-                  <span class="experience-years">2024 - 2025</span>
-                </span>
-                <span class="experience-role">Product Design Lead</span>
-              </span>
-              <span class="chevron" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path d="M9 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </span>
-            </a>
-          </li>
-          <li>
-            <a class="experience-item" href="motion-explorations/">
-              <img
-                class="experience-logo"
-                src="assets/logos/explorations.png"
-                alt=""
-                width="40"
-                height="40"
-              />
-              <span class="experience-copy">
-                <span class="experience-top">
-                  <span class="experience-company">Explorations + Motion</span>
-                </span>
-              </span>
-              <span class="chevron" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path d="M9 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </span>
-            </a>
-          </li>
-        </ul>
-      </section>
-
-      <hr class="divider" />
-
-      <section class="section" id="education" aria-labelledby="education-title">
-        <h2 class="section-title" id="education-title">Education</h2>
-        <ul class="education-list">
-          <li class="education-item">
-            <div class="education-top">
-              <span class="education-degree">Bachelor of Engineering (B.Eng.)</span>
-              <span class="education-years">2009 - 2013</span>
-            </div>
-            <div class="education-school">University of Applied Sciences Deggendorf</div>
-          </li>
-          <li class="education-item">
-            <div class="education-top">
-              <span class="education-degree">Computer Science</span>
-              <span class="education-years">2011 - 2012</span>
-            </div>
-            <div class="education-school">Reykjavik University</div>
-          </li>
-        </ul>
-      </section>
-
-      <hr class="divider" />
-
-      <section class="section" id="about" aria-labelledby="about-title">
-        <h2 class="section-title" id="about-title">About</h2>
-        <div class="about-copy">
-          <p>
-            Over a decade of experience crafting digital products, brands and
-            experiences that are used by Millions of people every day.
-          </p>
-          <p>
-            Embracing growth, I continually combine extensive experience in
-            <span class="emphasis">Product</span>,
-            <span class="emphasis">Motion</span>,
-            <span class="emphasis">Sound</span> and
-            <span class="emphasis">Brand</span>-Design
-          </p>
-          <p>
-            I am dedicated to shaping a better future through Design. My approach
-            always puts people first — from clients to users.
-          </p>
-          <p>Curious and optimistic.</p>
-        </div>
-      </section>
-
-      <hr class="divider" />
-
-      <section class="section bottom-grid" aria-label="Contact and location">
-        <div id="contact">
-          <h2 class="section-title">Contact</h2>
-          <ul class="contact-list">
-            <li>
-              <a class="contact-link" href="mailto:thomasbogner89@gmail.com">
-                <span class="icon-tile mail" aria-hidden="true">✉️</span>
-                <span>mail@tombogner.com</span>
-              </a>
-            </li>
-            <li>
-              <a
-                class="contact-link"
-                href="https://www.linkedin.com/in/tbogner/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span class="icon-tile" aria-hidden="true">
-                  <img src="assets/logos/linkedin.png" alt="" width="24" height="24" />
-                </span>
-                <span>LinkedIn</span>
-                <span class="external" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                    <path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                </span>
-              </a>
-            </li>
-            <li>
-              <a
-                class="contact-link"
-                href="https://dribbble.com/bogner"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span class="icon-tile dribbble" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7" />
-                    <path
-                      d="M7.2 8.2c2.4 2.7 5.1 4.8 8.3 6.1M5.4 13.2c2.9-.3 5.7.1 8.6 1.8M9.2 5.6c1.5 2.8 2.4 5.8 2.6 8.9"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.5"
-                      stroke-linecap="round"
-                    />
-                  </svg>
-                </span>
-                <span>Dribbble</span>
-                <span class="external" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                    <path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                </span>
-              </a>
-            </li>
-          </ul>
-        </div>
-
-        <div id="meet">
-          <h2 class="section-title">Meet in</h2>
-          <ul class="meet-list">
-            <li>
-              <div class="meet-row">
-                <span class="icon-tile" aria-hidden="true">
-                  <img src="assets/logos/berlin.png" alt="" width="24" height="24" />
-                </span>
-                <span>Berlin, Germany</span>
-              </div>
-              <div
-                class="berlin-time"
-                id="berlin-clock"
-                aria-live="polite"
-                title="Current time in Europe/Berlin"
-              >
-                --:--
-              </div>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <hr class="divider" />
-
-      <footer class="site-footer">
-        <span>© Tom Bogner</span>
-        <a href="presentation/">Made in Europe 🇪🇺</a>
-      </footer>
+        <span class="tile-label"><i>IV</i> sqior <em>2024–2025</em></span>
+      </a>
+      <a class="tile" href="motion-explorations/" style="--x: 70%; --y: 41%; --w: 22vw; --speed: 0.9">
+        <video autoplay muted loop playsinline preload="metadata" poster="assets/case-studies/motion/01-poster.jpg">
+          <source src="assets/case-studies/motion/01.mp4" type="video/mp4" />
+        </video>
+        <span class="tile-label"><i>V</i> Explorations + Motion</span>
+      </a>
+      <a class="tile tile--extra" href="pitch/" style="--x: 35%; --y: 66%; --w: 26vw; --speed: 1.1" tabindex="-1" aria-hidden="true">
+        <img src="assets/case-studies/pitch/02.png" alt="Pitch presentation editor" width="2048" height="1152" />
+      </a>
+      <a class="tile tile--extra" href="microsoft/" style="--x: 74%; --y: 75%; --w: 18vw; --speed: 1.3" tabindex="-1" aria-hidden="true">
+        <img src="assets/case-studies/microsoft/03.png" alt="Outlook Sticky Notes" width="1672" height="1132" />
+      </a>
+      <a class="tile tile--extra" href="sqior/" style="--x: 3%; --y: 82%; --w: 22vw; --speed: 0.7" tabindex="-1" aria-hidden="true">
+        <img src="assets/case-studies/sqior/02.png" alt="sqior analytics dashboard" width="2048" height="989" />
+      </a>
     </div>
 
-    <script src="js/main.js" defer></script>
+    <main class="overlay" id="overlay">
+      <section class="block block--intro">
+        <h1 class="display">
+          <span class="pill">Tom Bogner</span><sup>I</sup> Product
+          Design<sup>II</sup> &amp; Brand <span class="ring">Direction.</span> Crafting
+          products <span class="strike">with clarity and</span>
+          purpose<sup>III</sup> for over <span class="pill">a decade.</span><sup>IV</sup>
+        </h1>
+      </section>
+
+      <section class="block block--about" aria-labelledby="about-title">
+        <h2 class="kicker" id="about-title">About</h2>
+        <p class="display display--about">
+          Over a decade of experience crafting digital products, brands and
+          experiences that are used by <span class="pill">Millions</span> of
+          people every day.
+        </p>
+        <p class="display display--about">
+          Embracing growth, I continually combine extensive experience in
+          <span class="ring">Product</span>, Motion, <span class="strike">Sound</span>
+          and Brand-Design.
+        </p>
+        <p class="display display--about">
+          I am dedicated to shaping a better future through Design. My approach
+          always puts people first — from clients to users.
+        </p>
+        <p class="display display--about"><span class="pill">Curious and optimistic.</span><sup>V</sup></p>
+      </section>
+
+      <div class="reveal-spacer" aria-hidden="true">
+        <p class="reveal-hint">Selected work</p>
+      </div>
+    </main>
+
+    <footer class="closing">
+      <div class="closing-grid">
+        <section>
+          <h2 class="kicker">Contact</h2>
+          <ul>
+            <li><a href="mailto:thomasbogner89@gmail.com">mail@tombogner.com</a></li>
+            <li><a href="https://www.linkedin.com/in/tbogner/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+            <li><a href="https://dribbble.com/bogner" target="_blank" rel="noopener noreferrer">Dribbble ↗</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2 class="kicker">Education</h2>
+          <ul>
+            <li>Bachelor of Engineering (B.Eng.) <em>2009–2013</em><br />University of Applied Sciences Deggendorf</li>
+            <li>Computer Science <em>2011–2012</em><br />Reykjavik University</li>
+          </ul>
+        </section>
+        <section>
+          <h2 class="kicker">Meet in</h2>
+          <ul>
+            <li>Berlin, Germany</li>
+          </ul>
+        </section>
+      </div>
+      <div class="closing-bottom">
+        <span>© Tom Bogner</span>
+        <a href="presentation/">Made in Europe 🇪🇺</a>
+      </div>
+    </footer>
+
+    <script src="js/alt.js" defer></script>
   </body>
 </html>
