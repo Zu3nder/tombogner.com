@@ -1,42 +1,38 @@
 (() => {
-  const clockEl = document.getElementById("berlin-clock");
-  const overlay = document.getElementById("overlay");
-  const root = document.documentElement;
+  document.documentElement.classList.add("js");
 
+  const clockEl = document.getElementById("berlin-clock");
   const formatter = new Intl.DateTimeFormat("en-US", {
     timeZone: "Europe/Berlin",
     hour: "numeric",
     minute: "2-digit",
     hour12: true,
   });
-
   const tickClock = () => {
     if (clockEl) clockEl.textContent = formatter.format(new Date());
   };
   tickClock();
   window.setInterval(tickClock, 1000);
 
-  let ticking = false;
+  const items = document.querySelectorAll(".poster > .txt, .poster > .cell");
+  if (!("IntersectionObserver" in window)) {
+    items.forEach((el) => el.classList.add("is-in"));
+    return;
+  }
 
-  // 0 while the type covers the collage, 1 once the last text block has scrolled past
-  const update = () => {
-    ticking = false;
-    const vh = window.innerHeight;
-    const textEnd = overlay.offsetHeight - document.querySelector(".reveal-spacer").offsetHeight;
-    const start = textEnd - vh * 0.9;
-    const reveal = Math.min(1, Math.max(0, (window.scrollY - start) / (vh * 0.7)));
-    root.style.setProperty("--reveal", reveal.toFixed(3));
-    document.body.classList.toggle("is-revealed", reveal > 0.6);
-  };
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-in");
+        observer.unobserve(entry.target);
+      });
+    },
+    { rootMargin: "0px 0px -8% 0px" }
+  );
 
-  const onScroll = () => {
-    if (!ticking) {
-      ticking = true;
-      window.requestAnimationFrame(update);
-    }
-  };
-
-  window.addEventListener("scroll", onScroll, { passive: true });
-  window.addEventListener("resize", onScroll);
-  update();
+  items.forEach((el, i) => {
+    el.style.transitionDelay = `${(i % 4) * 60}ms`;
+    observer.observe(el);
+  });
 })();
