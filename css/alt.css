@@ -58,6 +58,14 @@ a {
   overflow-wrap: normal;
 }
 
+/* Font size is set by js/alt.js to fill the block */
+.txt--fit {
+  padding: calc(var(--cell) * 0.1) calc(var(--cell) * 0.14);
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  overflow: hidden;
+}
+
 .cell {
   position: relative;
   display: block;
